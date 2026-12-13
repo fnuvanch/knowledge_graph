@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 430" width="1040" height="430" role="img" aria-label="brain-graph CLI terminal demo preview">
+  <defs>
+    <linearGradient id="winBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#090D14"/>
+    </linearGradient>
+    <linearGradient id="titleBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2532"/>
+      <stop offset="100%" stop-color="#151B26"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer window -->
+  <rect width="1040" height="430" rx="14" fill="url(#winBg)" stroke="#263042" stroke-width="1.2"/>
+  <path d="M 1 14 Q 1 1 14 1 L 1026 1 Q 1039 1 1039 14 L 1039 38 L 1 38 Z" fill="url(#titleBar)"/>
+  <line x1="1" y1="38" x2="1039" y2="38" stroke="#263042"/>
+
+  <!-- Traffic lights -->
+  <circle cx="22" cy="19.5" r="6" fill="#FF5F56"/>
+  <circle cx="42" cy="19.5" r="6" fill="#FFBD2E"/>
+  <circle cx="62" cy="19.5" r="6" fill="#27C93F"/>
+  <text x="520" y="24" text-anchor="middle" fill="#9CA3AF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">brain-graph — zsh (zero external dependencies)</text>
+
+  <!-- Terminal body -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,monospace" font-size="12.5">
+    <!-- Command 1 -->
+    <text x="24" y="70" fill="#34D399">$</text>
+    <text x="40" y="70" fill="#F9FAFB" font-weight="600">brain-graph status --check</text>
+    <text x="24" y="92" fill="#67E8F9">brain-graph status (v0.1.0)</text>
+    <text x="24" y="112" fill="#9CA3AF">  Python / SQLite : <tspan fill="#E5E7EB">3.12.1</tspan>  ·  <tspan fill="#E5E7EB">SQLite 3.43.1</tspan>  <tspan fill="#34D399">[FTS5 OK]</tspan></text>
+    <text x="24" y="132" fill="#9CA3AF">  Obsidian Vault  : <tspan fill="#C4B5FD">./field-notes</tspan>  <tspan fill="#6B7280">(auto-detected .obsidian/)</tspan></text>
+    <text x="24" y="152" fill="#9CA3AF">  Database        : <tspan fill="#E5E7EB">graphify-out/brain_graph.db</tspan>  <tspan fill="#34D399">[Stale: False · 0o600]</tspan></text>
+    <text x="24" y="172" fill="#9CA3AF">  Indexed Graph   : <tspan fill="#FBBF24">68 nodes</tspan> · <tspan fill="#FBBF24">86 edges</tspan> · <tspan fill="#FBBF24">3 hyperedges</tspan> · <tspan fill="#FBBF24">10 communities</tspan> · <tspan fill="#34D399">Ready ✓</tspan></text>
+
+    <!-- Divider -->
+    <line x1="24" y1="190" x2="1016" y2="190" stroke="#1F2937" stroke-dasharray="4 4"/>
+
+    <!-- Command 2 -->
+    <text x="24" y="216" fill="#34D399">$</text>
+    <text x="40" y="216" fill="#F9FAFB" font-weight="600">brain-graph query search "theme colors"</text>
+    <text x="860" y="216" fill="#34D399" font-size="11">⚡ 2.1 ms · FTS5 BM25</text>
+
+    <text x="24" y="240" fill="#67E8F9" font-weight="600">## Graph Nodes (camelCase / snake_case expanded)</text>
+    <text x="24" y="262" fill="#F9FAFB">  1. <tspan fill="#34D399" font-weight="600">useThemeColors()</tspan> <tspan fill="#9CA3AF">[nova-web · code · degree 11]</tspan></text>
+    <text x="24" y="280" fill="#6B7280">     src: nova-web/src/hooks/useThemeColors.ts  →  neighbors: ThemeProvider, TokenPalette, DashboardCard</text>
+    <text x="24" y="302" fill="#F9FAFB">  2. <tspan fill="#A78BFA" font-weight="600">Design Token Revamp Decision</tspan> <tspan fill="#9CA3AF">[field-notes · document · semantic]</tspan></text>
+    <text x="24" y="320" fill="#6B7280">     rationale: "Centralize dark/light surface tokens in useThemeColors() instead of inline hex values"</text>
+
+    <!-- Divider -->
+    <line x1="24" y1="338" x2="1016" y2="338" stroke="#1F2937" stroke-dasharray="4 4"/>
+
+    <!-- Command 3 -->
+    <text x="24" y="364" fill="#34D399">$</text>
+    <text x="40" y="364" fill="#F9FAFB" font-weight="600">brain-graph query path "atlas-api" "nova-web"</text>
+    <text x="24" y="388" fill="#E5E7EB">  <tspan fill="#22D3EE" font-weight="600">Project: Atlas API</tspan> <tspan fill="#FBBF24">--[serves_schema_to · 1.0]--&gt;</tspan> <tspan fill="#34D399" font-weight="600">Project: Nova Web</tspan> <tspan fill="#9CA3AF">(1 hop)</tspan></text>
+    <text x="24" y="408" fill="#6B7280">  source: field-notes/architecture.md  ·  zero external noise nodes traversed</text>
+  </g>
+</svg>

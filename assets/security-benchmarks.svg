@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 390" width="1120" height="390" role="img" aria-label="brain-graph-mcp performance benchmarks and 6-layer security model">
+  <defs>
+    <linearGradient id="bgSec" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="barRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1120" height="390" rx="16" fill="url(#bgSec)" stroke="#1F2937" stroke-width="1.2"/>
+
+  <!-- LEFT CARD: Performance & Token Reduction -->
+  <g transform="translate(28, 28)">
+    <rect width="516" height="334" rx="12" fill="#0F172A" stroke="#1E293B"/>
+    <text x="22" y="34" fill="#22D3EE" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">BENCHMARKS (5,854-NODE MULTI-PROJECT WORKSPACE)</text>
+    <text x="22" y="58" fill="#F9FAFB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="17" font-weight="700">Milliseconds to Query · 81.7× Fewer Tokens</text>
+
+    <!-- Stat cards row -->
+    <g transform="translate(22, 76)">
+      <rect width="148" height="68" rx="8" fill="#111827" stroke="#1F2937"/>
+      <text x="14" y="30" fill="#34D399" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="22" font-weight="800">1–7 ms</text>
+      <text x="14" y="52" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="11">FTS5 BM25 search</text>
+
+      <rect x="162" width="148" height="68" rx="8" fill="#111827" stroke="#1F2937"/>
+      <text x="176" y="30" fill="#22D3EE" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="22" font-weight="800">81.7×</text>
+      <text x="176" y="52" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="11">Avg token reduction</text>
+
+      <rect x="324" width="148" height="68" rx="8" fill="#111827" stroke="#1F2937"/>
+      <text x="338" y="30" fill="#A78BFA" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="22" font-weight="800">0 deps</text>
+      <text x="338" y="52" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="11">Pure Python stdlib</text>
+    </g>
+
+    <!-- Visual token bar comparison -->
+    <g transform="translate(22, 170)">
+      <text x="0" y="14" fill="#D1D5DB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="12" font-weight="600">Context Tokens per Architectural Question</text>
+
+      <text x="0" y="42" fill="#9CA3AF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Raw corpus scan</text>
+      <text x="472" y="42" text-anchor="end" fill="#9CA3AF" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">~886,668 tokens</text>
+      <rect x="0" y="50" width="472" height="14" rx="7" fill="url(#barRed)"/>
+
+      <text x="0" y="88" fill="#E5E7EB" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="600">brain-graph SQLite / MCP</text>
+      <text x="472" y="88" text-anchor="end" fill="#34D399" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">~10,856 tokens (52.8× – 593× less)</text>
+      <rect x="0" y="96" width="472" height="14" rx="7" fill="#1E293B"/>
+      <rect x="0" y="96" width="16" height="14" rx="7" fill="url(#barCyan)"/>
+
+      <text x="0" y="138" fill="#6B7280" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5">Verified: 61/61 automated tests · Python 3.10–3.13 · Ubuntu &amp; macOS CI</text>
+    </g>
+  </g>
+
+  <!-- RIGHT CARD: 6-Layer Security Model -->
+  <g transform="translate(568, 28)">
+    <rect width="524" height="334" rx="12" fill="#0F172A" stroke="#1E293B"/>
+    <text x="22" y="34" fill="#FBBF24" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">DEFENSE-IN-DEPTH SECURITY MODEL</text>
+    <text x="22" y="58" fill="#F9FAFB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="17" font-weight="700">Hardened for Autonomous LLM Tool Calls</text>
+
+    <g transform="translate(22, 76)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+      <!-- Item 1 -->
+      <rect y="0" width="480" height="36" rx="7" fill="#111827" stroke="#1F2937"/>
+      <circle cx="18" cy="18" r="5" fill="#34D399"/>
+      <text x="34" y="22" fill="#F9FAFB" font-size="12" font-weight="600">Read-Only SQL</text>
+      <text x="148" y="22" fill="#9CA3AF" font-size="11.5">URI mode=ro + PRAGMA query_only + pragma_* TVF block</text>
+
+      <!-- Item 2 -->
+      <rect y="42" width="480" height="36" rx="7" fill="#111827" stroke="#1F2937"/>
+      <circle cx="18" cy="60" r="5" fill="#22D3EE"/>
+      <text x="34" y="64" fill="#F9FAFB" font-size="12" font-weight="600">2.0s DoS Guard</text>
+      <text x="148" y="64" fill="#9CA3AF" font-size="11.5">set_progress_handler aborts runaway CTEs &amp; cross-joins</text>
+
+      <!-- Item 3 -->
+      <rect y="84" width="480" height="36" rx="7" fill="#111827" stroke="#1F2937"/>
+      <circle cx="18" cy="102" r="5" fill="#A78BFA"/>
+      <text x="34" y="106" fill="#F9FAFB" font-size="12" font-weight="600">Sandboxed Read</text>
+      <text x="148" y="106" fill="#9CA3AF" font-size="11.5">Symlink-resolved root; blocks .env, keys, DBs &amp; binaries</text>
+
+      <!-- Item 4 -->
+      <rect y="126" width="480" height="36" rx="7" fill="#111827" stroke="#1F2937"/>
+      <circle cx="18" cy="144" r="5" fill="#FBBF24"/>
+      <text x="34" y="148" fill="#F9FAFB" font-size="12" font-weight="600">Secret Guardrail</text>
+      <text x="148" y="148" fill="#9CA3AF" font-size="11.5">Blocks API keys, JWTs, PEMs &amp; DB passwords in memories</text>
+
+      <!-- Item 5 -->
+      <rect y="168" width="480" height="36" rx="7" fill="#111827" stroke="#1F2937"/>
+      <circle cx="18" cy="186" r="5" fill="#FB7185"/>
+      <text x="34" y="190" fill="#F9FAFB" font-size="12" font-weight="600">32K Payload Cap</text>
+      <text x="148" y="190" fill="#9CA3AF" font-size="11.5">Prevents context blowups; valid JSON truncation envelope</text>
+
+      <!-- Item 6 -->
+      <rect y="210" width="480" height="36" rx="7" fill="#111827" stroke="#1F2937"/>
+      <circle cx="18" cy="228" r="5" fill="#60A5FA"/>
+      <text x="34" y="232" fill="#F9FAFB" font-size="12" font-weight="600">MCP 2025-06-18</text>
+      <text x="148" y="232" fill="#9CA3AF" font-size="11.5">Lifecycle gating, strict ID check, RFC-8259 JSON, 0o600</text>
+    </g>
+  </g>
+</svg>

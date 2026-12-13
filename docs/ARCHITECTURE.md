@@ -4,6 +4,8 @@
 
 ## Data Flow
 
+![System Architecture & Data Flow](../assets/architecture.svg)
+
 ```mermaid
 flowchart LR
     G["Graphify Outputs<br/>(graph.json, .graphify_labels.json, manifest.json)"] --> B["Builder<br/>(atomic temp-file + os.replace, 0o600)"]
@@ -34,6 +36,9 @@ flowchart LR
    - Checks `graph.json` mtime/SHA-256 against `meta` for staleness warnings.
 
 3. **Obsidian-Synced Memory Store (`src/brain_graph_mcp/memory.py`)**
+
+   ![Two-Way Obsidian Memory Sync](../assets/obsidian-sync.svg)
+
    - Maintains `memories.md` as human-editable Markdown organized by category (`preference`, `fact`, `decision`, `goal`, `project_note`).
    - Syncs incrementally with `brain_memories.db` (FTS5) by checking `(mtime_ns, size, ino)` on every read, search, or write.
    - Uses advisory `fcntl.flock` locking and atomic `os.replace()` swaps.

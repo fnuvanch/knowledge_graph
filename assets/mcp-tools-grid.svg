@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 370" width="1120" height="370" role="img" aria-label="12 MCP tools and 4 MCP resources overview">
+  <defs>
+    <linearGradient id="bgGrid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1120" height="370" rx="16" fill="url(#bgGrid)" stroke="#1F2937" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="32" y="38" fill="#F9FAFB" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="18" font-weight="700">MCP Tool &amp; Resource Surface</text>
+  <text x="32" y="58" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="12.5">10 read-only graph &amp; code tools · 2 secret-guarded memory write tools · 4 live Markdown resources</text>
+
+  <!-- Column 1: Discovery & Graph Search (Cyan) -->
+  <g transform="translate(32, 80)">
+    <rect width="336" height="258" rx="12" fill="#0F172A" stroke="#164E63"/>
+    <text x="16" y="26" fill="#22D3EE" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">DISCOVERY &amp; SEARCH (READ-ONLY)</text>
+    <line x1="16" y1="36" x2="320" y2="36" stroke="#1E293B"/>
+
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+      <rect x="16" y="48" width="304" height="38" rx="6" fill="#111827" stroke="#1F2937"/>
+      <text x="26" y="64" fill="#67E8F9" font-size="11.5" font-weight="700">brain_about</text>
+      <text x="26" y="79" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">Workspace overview, hubs, risks &amp; staleness</text>
+
+      <rect x="16" y="94" width="304" height="38" rx="6" fill="#111827" stroke="#1F2937"/>
+      <text x="26" y="110" fill="#67E8F9" font-size="11.5" font-weight="700">brain_search</text>
+      <text x="26" y="125" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">Weighted FTS5 BM25 + camelCase recall</text>
+
+      <rect x="16" y="140" width="304" height="38" rx="6" fill="#111827" stroke="#1F2937"/>
+      <text x="26" y="156" fill="#67E8F9" font-size="11.5" font-weight="700">brain_project</text>
+      <text x="26" y="171" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">Deep dive: god nodes, links, siblings, risks</text>
+
+      <rect x="16" y="186" width="304" height="38" rx="6" fill="#111827" stroke="#1F2937"/>
+      <text x="26" y="202" fill="#67E8F9" font-size="11.5" font-weight="700">brain_recent</text>
+      <text x="26" y="217" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">Filter projects by timeline, status, language</text>
+    </g>
+    <text x="16" y="244" fill="#6B7280" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">All tools support format="md" | "json"</text>
+  </g>
+
+  <!-- Column 2: Traversal, SQL & File Inspection (Emerald) -->
+  <g transform="translate(392, 80)">
+    <rect width="336" height="258" rx="12" fill="#0F172A" stroke="#065F46"/>
+    <text x="16" y="26" fill="#34D399" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">GRAPH TRAVERSAL, SQL &amp; CODE</text>
+    <line x1="16" y1="36" x2="320" y2="36" stroke="#1E293B"/>
+
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+      <rect x="16" y="48" width="304" height="38" rx="6" fill="#111827" stroke="#1F2937"/>
+      <text x="26" y="64" fill="#6EE7B7" font-size="11.5" font-weight="700">brain_neighbors  ·  brain_path</text>
+      <text x="26" y="79" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">1–2 hop BFS subgraph &amp; shortest cross-repo path</text>
+
+      <rect x="16" y="94" width="304" height="38" rx="6" fill="#111827" stroke="#1F2937"/>
+      <text x="26" y="110" fill="#6EE7B7" font-size="11.5" font-weight="700">brain_sql</text>
+      <text x="26" y="125" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">Read-only SELECT/WITH/EXPLAIN (2.0s guard)</text>
+
+      <rect x="16" y="140" width="304" height="38" rx="6" fill="#111827" stroke="#1F2937"/>
+      <text x="26" y="156" fill="#6EE7B7" font-size="11.5" font-weight="700">brain_schema</text>
+      <text x="26" y="171" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">Live tables, 6 views, row counts &amp; SQL recipes</text>
+
+      <rect x="16" y="186" width="304" height="38" rx="6" fill="#111827" stroke="#1F2937"/>
+      <text x="26" y="202" fill="#6EE7B7" font-size="11.5" font-weight="700">brain_read</text>
+      <text x="26" y="217" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">Sandboxed file excerpts (.env &amp; keys blocked)</text>
+    </g>
+    <text x="16" y="244" fill="#6B7280" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">Strict readOnlyHint: true · 32K cap</text>
+  </g>
+
+  <!-- Column 3: Obsidian Memory & Resources (Violet) -->
+  <g transform="translate(752, 80)">
+    <rect width="336" height="258" rx="12" fill="#0F172A" stroke="#5B21B6"/>
+    <text x="16" y="26" fill="#A78BFA" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">OBSIDIAN MEMORY &amp; RESOURCES</text>
+    <line x1="16" y1="36" x2="320" y2="36" stroke="#1E293B"/>
+
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+      <rect x="16" y="48" width="304" height="38" rx="6" fill="#111827" stroke="#4C1D95"/>
+      <text x="26" y="64" fill="#DDD6FE" font-size="11.5" font-weight="700">brain_remember</text>
+      <text x="26" y="79" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">Create, update, or supersede (secrets blocked)</text>
+
+      <rect x="16" y="94" width="304" height="38" rx="6" fill="#111827" stroke="#4C1D95"/>
+      <text x="26" y="110" fill="#DDD6FE" font-size="11.5" font-weight="700">brain_forget  ·  brain_memories</text>
+      <text x="26" y="125" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="10.5">Delete by ID or list/search memories.md</text>
+
+      <rect x="16" y="140" width="304" height="84" rx="6" fill="#111827" stroke="#1F2937"/>
+      <text x="26" y="158" fill="#FBBF24" font-size="10.5" font-weight="700">4 LIVE MARKDOWN RESOURCES</text>
+      <text x="26" y="177" fill="#E5E7EB" font-size="10.5">brain://about     · workspace briefing</text>
+      <text x="26" y="193" fill="#E5E7EB" font-size="10.5">brain://schema    · SQL tables &amp; recipes</text>
+      <text x="26" y="209" fill="#E5E7EB" font-size="10.5">brain://risks     · brain://memories</text>
+    </g>
+    <text x="16" y="244" fill="#6B7280" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">Survives graph rebuilds · flock atomic</text>
+  </g>
+</svg>
