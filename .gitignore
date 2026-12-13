@@ -1,0 +1,32 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local workspace configuration, memories, and secrets
+brain-graph.json
+memories.md
+.env
+.env.*
+
+# Graphify & SQLite artifacts
+graphify-out/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite*
+*.lock
+
+# OS artifacts
+.DS_Store
+Thumbs.db

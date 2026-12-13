@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "name": "Ada Example",
+    "aliases": ["Ada"],
+    "node_ids": ["ada_example"]
+  },
+  "obsidian_vault": "vault",
+  "fact_rules": {
+    "career_relations": ["held_role"],
+    "identity_relations": ["proficient_in", "built"],
+    "family_projects": [],
+    "exclude_risk_patterns": [],
+    "exclude_career_source_patterns": []
+  },
+  "read_blocklist": [],
+  "exclude_paths": ["node_modules", ".venv"],
+  "project_status": {
+    "atlas-api": "active",
+    "nova-web": "active",
+    "field-notes": "active"
+  },
+  "project_aliases": {
+    "atlas": "atlas-api"
+  },
+  "project_categories": {
+    "atlas-api": "Backend",
+    "nova-web": "Frontend",
+    "field-notes": "Knowledge Vault"
+  }
+}
